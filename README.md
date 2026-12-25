@@ -61,7 +61,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## ✦ Connect
 
-- **Portfolio:** [Live Website — Coming Soon](#)
+- **Portfolio:** [Beyond the Code](https://beyond-the-code-six.vercel.app/)
 - **GitHub:** [@Shahdasklany](https://github.com/Shahdasklany)
 - **LinkedIn:** [Shahd Alasklany](https://www.linkedin.com/in/shahd-alasklany-2oo6)
 - **Email:** [shahdalasklany@gmail.com](mailto:shahdalasklany@gmail.com)
